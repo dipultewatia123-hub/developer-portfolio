@@ -16,4 +16,4 @@ BCA (AI & Data Science) Student | K.R. Mangalam University, Gurugram
 
 ## Documents
 
-- **Resume:** [my_resume_v1.pdf](my_resume_v1.pdf)
+- **Resume:** [my_resume_v1.pdf](my_resume_v.pdf)
